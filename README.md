@@ -7,6 +7,12 @@
 一个通用的 Agent Skill（SKILL.md 格式）。装进 Claude Code、Codex、Antigravity 等支持技能的 AI 工具后，
 它们就能“看”视频和**正在进行的直播**，并整理出学习心得。
 
+![video-watcher 演示：运行技能 → AI 拿到逐字稿和关键画面 → 写出学习心得](docs/demo.png)
+
+> 真实案例：让 AI 看一个 2 分钟的 B站小红书封面教程，1 分 25 秒拿到材料，AI 读完写出的心得见
+> [examples/xiaohongshu-cover/notes.md](examples/xiaohongshu-cover/notes.md)。关键画面里的“封面大小 3:4”
+> 口播里一句没提，只听字幕的工具会漏掉。
+
 ## 亮点：边录边看直播
 
 大多数“让 AI 看视频”的工具都要等视频下载完才能处理，直播没法用。`live.py` 的做法是：
