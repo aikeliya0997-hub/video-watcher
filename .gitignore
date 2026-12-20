@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+video_notes/
+_work_*/
+.env
